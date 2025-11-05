@@ -822,7 +822,7 @@ public class Menu {
             ind.addAll(invoiceDetailsList.find(st.getIdInvoice()));
         }
 
-        // Gom so luong tung sach
+        // Gom so luong tung sach 
         Map<String, Integer> bookSales = new HashMap<>();
         for (InvoiceDetail detail : ind) {
             String idBook = detail.getIdBook();
